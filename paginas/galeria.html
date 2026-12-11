@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDIFTEC No. 12 | Galería</title>
+<meta name="theme-color" content="#06104a">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body data-root="../" data-page="galeria">
+<header id="site-header"></header>
+<main>
+  <section class="page-hero">
+    <div class="slot" data-slot="paginas/banner-galeria"></div>
+    <div class="container">
+      <div class="crumbs"><a href="../index.html">Inicio</a> <span>/</span> <span>Galería</span></div>
+      <h1>Galería</h1>
+      <p>Conoce nuestras instalaciones: sala de cómputo, salones de especialidad, cancha y cafetería.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="tabbar" role="tablist" aria-label="Contenido de la galería">
+        <button role="tab" id="t-fotos" aria-controls="p-fotos" aria-selected="true">Fotos</button>
+      </div>
+
+      <!-- FOTOS -->
+      <div class="tabpanel" id="p-fotos" role="tabpanel" aria-labelledby="t-fotos">
+        <div class="gallery collage">
+        <button data-cap="Entrada del plantel" aria-label="Ampliar foto: Entrada del plantel"><span class="slot" data-slot="galeria/01" style="--g1:#1747e0;--g2:#06104a"></span><span class="cap">Entrada del plantel</span></button>
+        <button data-cap="Cancha" aria-label="Ampliar foto: Cancha"><span class="slot" data-slot="galeria/02" style="--g1:#0f2fb0;--g2:#030817"></span><span class="cap">Cancha</span></button>
+        <button data-cap="Salón de Informática" aria-label="Ampliar foto: Salón de Informática"><span class="slot" data-slot="galeria/03" style="--g1:#2f6bff;--g2:#0a1a7a"></span><span class="cap">Salón de Informática</span></button>
+        <button data-cap="Salón de Agropecuario" aria-label="Ampliar foto: Salón de Agropecuario"><span class="slot" data-slot="galeria/04" style="--g1:#0a1a7a;--g2:#02061c"></span><span class="cap">Salón de Agropecuario</span></button>
+        <button data-cap="Cafetería" aria-label="Ampliar foto: Cafetería"><span class="slot" data-slot="galeria/05" style="--g1:#38bdf8;--g2:#06104a"></span><span class="cap">Cafetería</span></button>
+        <button data-cap="Biblioteca" aria-label="Ampliar foto: Biblioteca"><span class="slot" data-slot="galeria/06" style="--g1:#1747e0;--g2:#06104a"></span><span class="cap">Biblioteca</span></button>
+      </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visor de imágenes">
+  <button class="arrow close" aria-label="Cerrar"><i data-i="x"></i></button>
+  <button class="arrow prev" aria-label="Anterior"><i data-i="arrow-left"></i></button>
+  <div class="slot"></div>
+  <button class="arrow next" aria-label="Siguiente"><i data-i="arrow-right"></i></button>
+  <div class="legend"></div>
+</div>
+
+<footer id="site-footer"></footer>
+<script src="../js/layout.js"></script>
+<script src="../js/galeria.js"></script>
+</body>
+</html>

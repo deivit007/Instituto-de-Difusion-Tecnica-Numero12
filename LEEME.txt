@@ -1,0 +1,68 @@
+IDIFTEC No. 12 — CUMPLIMIENTO DE LA LISTA
+==========================================
+EXTRA CHAT BOT ........ js/chatbot.js (IdiBot, botón flotante en todas las páginas; responde de especialidades, inscripción, reinscripción, documentos, avisos, ubicación)
+MAPS .................. paginas/contacto.html (Google Maps). Cambia INFO.mapa en js/layout.js
+LINK .................. index.html -> "Enlaces de interés" (SEP, CURP, Becas, Cómo llegar) y redes en el pie
+PLANTILLAS ............ paginas/plantilla.html (copiar y renombrar para crear páginas nuevas)
+INDEX ................. index.html (carrusel de tarjetas, slider, especialidades, avisos, banner)
+CONTACTO .............. paginas/contacto.html (lámpara + formulario + mapa)
+PÁGINA CON IA ......... creada con ayuda de IA (Claude)
+EXPORTAR UN SITIO ..... todo el sitio es esta carpeta; se sube completa a cualquier hosting
+TEMA, NOMBRE Y MENÚ ... tema azul (css/estilos.css, variables :root); nombre IDIFTEC No. 12; menú líquido
+TAB ................... título y favicon de la pestaña + pestañas (tabs) en la Galería
+LOGO .................. img/logo-idiftec.png y logo-idiftec-blanco.png
+ESTRUCTURA DREAMWEAVER  carpetas: css/ js/ img/ paginas/ video/ descargas/
+1 TARJETA DE PRESENTACIÓN . img/disenos/tarjeta-frente.jpg y tarjeta-dorso.jpg
+1 FLYER .................. img/disenos/flyer.jpg
+1 VIDEO FLYER ............ video/video-flyer.mp4
+2 DISEÑOS PUBLICITARIOS .. img/disenos/publicidad-1.jpg y publicidad-2.jpg
+2 ANIMACIONES ........... video/animacion-1.mp4 y animacion-2.mp4
+2 GIF .................... img/gifs/gif-1.gif y gif-2.gif
+(Si tienes tus propias versiones hechas en Canva, reemplaza los archivos con el MISMO nombre.)
+
+MENÚS NUEVOS
+Especialidades ........ paginas/especialidades.html (Informática y Agropecuario; para agregar otra, copia un bloque <article class="esp">)
+Inscripciones ......... paginas/inscripciones.html (documentos, y solicitud oficial de inscripción/reinscripción con botón de ciclo escolar)
+Avisos y eventos ...... paginas/avisos.html — edita la lista AVISOS en js/avisos.js (los avisos actuales son de EJEMPLO)
+
+DATOS POR CAMBIAR: dirección, teléfono, correo y WhatsApp en js/layout.js (objeto INFO) y js/contacto.js.
+Los datos de las tarjetas, flyer y PDF (teléfono, nombre) son de ejemplo.
+Las fotos reales de la escuela van en img/ (ver img/LEEME_imagenes.txt).
+
+ACTUALIZACIÓN: Instituto de Difusión Técnica No. 12 · Redención del Campesino
+- Logo animado (el punto de la "i" cae y rebota, y el logo brilla): encabezado, portada, Nosotros y pie. Estilos .logo-a en css/estilos.css
+- Nosotros: historia, directora, misión/visión/valores y proyecto comunitario (composta, medio ambiente, pláticas del centro de salud)
+- Avisos y eventos: calendario sep–dic y feb–jun en js/avisos.js (lista EVENTOS). Los eventos de ejemplo se ajustan a tus fechas reales
+- Informática: Word, Excel, PowerPoint, mantenimiento de equipos y emprendimiento
+- Faltan por escribir en js/layout.js (objeto INFO): apellidos de la directora (directora) y año de creación (fundacion; si lo dejas vacío no se muestra)
+
+
+FRANJA SUPERIOR (estructura tomada de idiftec2.com.mx, con datos del No. 12)
+- Se genera en js/layout.js; edita INFO.cct y INFO.lema. Estilos .topbar al final de css/estilos.css.
+- Logos: img/logo-tabasco.png e img/lema-calidad-calidez.png (recortados de una captura; si tienes los originales, reemplázalos con el mismo nombre).
+
+
+SOLICITUD OFICIAL (paginas/inscripciones.html + js/inscripciones.js)
+- Reemplaza al formulario "Llena tu solicitud". Es la hoja carta oficial (escudo, logos, casillas y líneas que se pueden escribir en pantalla).
+- Pestañas Inscripción / Reinscripción: marcan la casilla correspondiente. Imprimir o guardar PDF usa el diálogo del navegador (sale en 1 hoja carta).
+- Botón "Pasar al ciclo 2027-2028": cambia solo el ciclo y el año de las fechas; lo escrito se conserva.
+  Se recuerda en el navegador de quien lo pulsa. Para cambiarlo PARA TODOS, edita CICLO_INICIAL en js/inscripciones.js.
+- Leyenda oficial del año ("2026, Año de Margarita Maza"): agrega la de cada año en LEYENDAS (js/inscripciones.js).
+  Si el año no está, la leyenda se oculta para no imprimir una incorrecta.
+- C.C.T. y correo del formato: objeto FORMATO en js/inscripciones.js (ahí está 27ECT0018M tal como viene en el PDF oficial).
+- PDF original para descargar: descargas/solicitud-inscripcion-reinscripcion-2026-2027.pdf (es fijo; no cambia con el botón de ciclo).
+- Imágenes del formato: img/formato/ (escudo y banner extraídos del PDF).
+
+
+FLYERS DE ESPECIALIDADES (portada y paginas/especialidades.html)
+- Reemplazan las tarjetas con icono. Imagenes: img/disenos/flyer-informatica.jpg y flyer-agropecuario.jpg (ya recortadas, sin margenes blancos).
+- Al presionar un flyer rebota y se abre en grande volando desde su lugar (giro 3D). Se cierra con la X, Esc o clic fuera.
+- Animacion en js/flyers.js; estilos al final de css/estilos.css (.flyer, .flyer-modal). Para cambiar un flyer, reemplaza el archivo con el mismo nombre.
+
+GALERÍA: se eliminaron las pestañas Diseños y Videos (y sus archivos: tarjetas, flyer, publicidad, GIF, animaciones y videos). Solo queda la pestaña Fotos.
+
+CLAVE C.C.T. corregida a 27ECT0018M (sitio y flyers). Facebook: https://www.facebook.com/idiftec12 (INFO.facebook en js/layout.js, Contacto y pie). Carrusel 2: fusion teclado + planta.
+
+CONTACTO: se quitaron las tarjetas "Datos de contacto" (se conservan mapa y botones de Maps/Facebook). Imagen de inscripciones en carrusel 5 y en banner de Inscripciones.
+
+GALERÍA: collage de instalaciones (img/galeria/01-05.jpg: sala de cómputo, cancha, salón Informática, salón Agropecuario, cafetería). Mismas fotos en el slider de inicio (img/inicio/slider-1..5.jpg).

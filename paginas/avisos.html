@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDIFTEC No. 12 | Avisos y eventos</title>
+<meta name="description" content="Avisos importantes y próximos eventos de IDIFTEC No. 12.">
+<meta name="theme-color" content="#06104a">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body data-root="../" data-page="avisos">
+<header id="site-header"></header>
+<main>
+  <section class="page-hero">
+    <div class="slot" data-slot="paginas/banner-avisos"></div>
+    <div class="container">
+      <div class="crumbs"><a href="../index.html">Inicio</a> <span>/</span> <span>Avisos y eventos</span></div>
+      <h1>Avisos y eventos</h1>
+      <p>Fechas importantes, comunicados y actividades de septiembre a junio.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filtros" role="group" aria-label="Filtrar">
+        <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-f="aviso" aria-pressed="false">Avisos</button>
+        <button type="button" data-f="evento" aria-pressed="false">Eventos</button>
+      </div>
+      <div class="avisos" id="lista-avisos"></div>
+    </div>
+  </section>
+
+  <section class="section tint" id="ciclo">
+    <div class="container">
+      <div class="section-head center"><span class="eyebrow">Calendario</span><h2>Actividades del ciclo escolar</h2><p>De septiembre a diciembre y de febrero a junio, con la Villa Navideña y la expo de empresas como cierre del ciclo.</p></div>
+      <div class="meses" id="calendario"></div>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="../js/layout.js"></script>
+<script src="../js/avisos.js"></script>
+</body>
+</html>

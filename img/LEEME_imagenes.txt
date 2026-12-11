@@ -1,0 +1,58 @@
+GUÍA DE IMÁGENES — IDIFTEC No. 12
+=================================
+Cada imagen que hagan se coloca en su carpeta con EXACTAMENTE el nombre indicado
+(formato .jpg, .png o .webp; el sitio detecta cualquiera de los tres).
+Mientras no exista la imagen, la página muestra un fondo azul de relleno.
+
+TIP: abre cualquier página agregando  ?guia  al final de la dirección
+(ej. index.html?guia) y cada espacio mostrará una etiqueta con el nombre de archivo que le corresponde.
+
+img/carrusel/        (portada, se usa como fondo grande Y como tarjeta)
+  1.jpg  2.jpg  3.jpg  4.jpg  5.jpg      -> 1920 x 1080 px (horizontal)
+
+img/inicio/
+  bienvenida.jpg                         -> 1600 x 1100 px (horizontal 16:11)
+
+img/oferta/
+  programa-1.jpg ... programa-6.jpg      -> 1200 x 750 px (16:10)
+
+img/nosotros/
+  historia.jpg                           -> 1400 x 960 px
+  equipo-1.jpg ... equipo-4.jpg          -> 600 x 600 px (cuadrada, se recorta en círculo)
+
+img/galeria/
+  01.jpg ... 09.jpg                      -> 1400 px de ancho mínimo (cualquier proporción razonable)
+
+img/paginas/        (franja superior de cada página)
+  banner-nosotros.jpg  banner-oferta.jpg  banner-galeria.jpg   -> 1920 x 700 px
+
+img/contacto/
+  mapa.jpg                               -> 1800 x 680 px (captura del mapa o foto del plantel)
+
+LOGOTIPO (ya incluido)
+  img/logo-idiftec.png          azul sobre transparente (para fondos claros)
+  img/logo-idiftec-blanco.png   blanco sobre transparente (para fondos oscuros)
+  img/favicon.png               icono de la pestaña del navegador
+
+Para cambiar textos del carrusel: js/carrusel.js (arreglo SLIDES, arriba del archivo)
+Para cambiar dirección, teléfono, correo y redes: js/layout.js (objeto INFO) y js/contacto.js (CONFIG)
+
+--------- AGREGADOS ---------
+img/inicio/
+  slider-1.jpg ... slider-5.jpg          -> 1600 x 700 px (slider de la portada)
+  banner-inscripciones.jpg               -> 1800 x 600 px (banner promocional)
+img/disenos/
+  tarjeta-frente.jpg  tarjeta-dorso.jpg  -> tarjeta de presentación (16:10)
+  flyer.jpg                              -> 3:4 vertical
+  publicidad-1.jpg  publicidad-2.jpg     -> 4:5 vertical (2 diseños publicitarios)
+img/gifs/
+  gif-1.gif  gif-2.gif                   -> cuadrados (2 GIF)
+img/animaciones/
+  poster-1.jpg  poster-2.jpg  poster-flyer.jpg   -> portadas opcionales de los videos
+video/   (carpeta nueva, archivos MP4)
+  animacion-1.mp4  animacion-2.mp4       -> 2 animaciones hechas en Canva
+  video-flyer.mp4                        -> video flyer
+
+--------- NUEVOS ---------
+img/paginas/banner-especialidades.jpg  banner-avisos.jpg  banner-inscripciones.jpg  -> 1920 x 700 px
+(Los diseños, GIF y posters de video ya vienen generados; reemplázalos con el mismo nombre si haces los tuyos.)

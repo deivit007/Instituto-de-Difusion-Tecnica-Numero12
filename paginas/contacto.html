@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IDIFTEC No. 12 | Contacto</title>
+<meta name="theme-color" content="#02050f">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body data-root="../" data-page="contacto">
+<header id="site-header"></header>
+<main>
+  <!-- ============ Escena de la lámpara + formulario ============ -->
+  <section class="lamp-scene" id="escena" data-on="false">
+    <div class="ambient"></div>
+    <canvas id="polvo" aria-hidden="true"></canvas>
+
+    <div class="avion" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><path d="M60 6 4 28l18 7 7 19 8-13 17 9z" fill="#eaf2ff"/><path d="M60 6 22 35l3 19 4-0 8-13z" fill="#b9d0ff"/><path d="M60 6 22 35l15 6z" fill="#8fb2ff"/></svg>
+    </div>
+
+    <div class="lamp-col">
+      <div class="lamp-wrap">
+        <div class="cone"></div>
+        <button class="lamp" id="lampara" type="button" aria-pressed="false" aria-label="Encender o apagar la lámpara">
+          <svg viewBox="0 0 400 500" aria-hidden="true">
+            <defs>
+              <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c3f86"/><stop offset="1" stop-color="#0d1738"/></linearGradient>
+            </defs>
+            <!-- base -->
+            <ellipse cx="150" cy="480" rx="98" ry="13" fill="#070d24"/>
+            <path d="M68 478 Q150 426 232 478 Z" fill="url(#metal)" stroke="#3d56a8" stroke-opacity=".55"/>
+            <!-- brazos -->
+            <line x1="150" y1="452" x2="112" y2="300" stroke="#1d2c66" stroke-width="10" stroke-linecap="round"/>
+            <line x1="150" y1="452" x2="112" y2="300" stroke="#4f6fd0" stroke-opacity=".35" stroke-width="2" stroke-linecap="round" transform="translate(-2 0)"/>
+            <line x1="112" y1="300" x2="190" y2="150" stroke="#1d2c66" stroke-width="10" stroke-linecap="round"/>
+            <line x1="112" y1="300" x2="190" y2="150" stroke="#4f6fd0" stroke-opacity=".35" stroke-width="2" stroke-linecap="round" transform="translate(-2 0)"/>
+            <circle cx="150" cy="452" r="10" fill="#16224d" stroke="#3d56a8"/>
+            <circle cx="112" cy="300" r="12" fill="#16224d" stroke="#3d56a8"/>
+            <!-- pantalla -->
+            <g transform="translate(190 140) rotate(-30)">
+              <path d="M-62 8 Q-62 -64 0 -64 Q62 -64 62 8 Z" fill="url(#metal)" stroke="#4f6fd0" stroke-opacity=".6"/>
+              <path d="M-46 -8 Q-44 -44 -8 -54" fill="none" stroke="#8fb2ff" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+              <ellipse class="shade-in" cx="0" cy="8" rx="62" ry="9"/>
+              <circle class="bulb" cx="0" cy="12" r="15"/>
+              <circle cx="0" cy="-66" r="5" fill="#2c3f86"/>
+            </g>
+          </svg>
+        </button>
+      </div>
+      <p class="hint"><i data-i="zap"></i><span id="hint-txt">Toca la lámpara para encenderla</span></p>
+    </div>
+
+    <div class="form-col">
+      <div class="login-card">
+        <h2>Contáctanos</h2>
+        <p class="sub">Déjanos tu mensaje y te responderemos lo antes posible.</p>
+
+        <div class="tabs" data-t="0" role="tablist">
+          <i aria-hidden="true"></i>
+          <button type="button" role="tab" aria-selected="true">Mensaje</button>
+          <button type="button" role="tab" aria-selected="false">Inscripción</button>
+        </div>
+
+        <form id="formulario" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre completo</label>
+            <div class="control"><i data-i="user"></i><input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre"></div>
+            <span class="msg">Escribe tu nombre.</span>
+          </div>
+          <div class="field">
+            <label for="correo">Correo electrónico</label>
+            <div class="control"><i data-i="mail"></i><input id="correo" name="correo" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com"></div>
+            <span class="msg">Escribe un correo válido.</span>
+          </div>
+          <div class="field extra">
+            <label for="telefono">Teléfono</label>
+            <div class="control"><i data-i="phone"></i><input id="telefono" name="telefono" type="tel" autocomplete="tel" placeholder="10 dígitos"></div>
+          </div>
+          <div class="field extra">
+            <label for="programa">Especialidad de interés</label>
+            <div class="control"><i data-i="book"></i>
+              <select id="programa" name="programa">
+                <option>Informática</option><option>Agropecuario</option><option>Aún no lo sé</option>
+              </select></div>
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <div class="control"><i data-i="send"></i><textarea id="mensaje" name="mensaje" placeholder="¿En qué podemos ayudarte?"></textarea></div>
+            <span class="msg">Cuéntanos un poco más.</span>
+          </div>
+          <label class="check"><input type="checkbox" name="privacidad"> Acepto el aviso de privacidad</label>
+          <button class="submit" type="submit"><span id="btn-enviar-txt">Enviar mensaje</span> <i data-i="arrow-right"></i></button>
+
+          <div class="divider">O ESCRÍBENOS POR</div>
+          <div class="alt">
+            <a href="https://www.facebook.com/idiftec12?mibextid=ZbWKwL" aria-label="Facebook" target="_blank" rel="noopener"><i data-i="facebook"></i></a>
+            <a id="alt-mail" href="#" aria-label="Correo"><i data-i="mail"></i></a>
+          </div>
+        </form>
+
+        <div class="exito" role="status">
+          <i data-i="check"></i>
+          <h3 style="color:#fff">¡Gracias por escribirnos!</h3>
+          <p style="color:#9fb0dd">Se abrirá tu aplicación de correo con el mensaje listo para enviar.</p>
+          <button class="btn btn-ghost" id="otro" type="button">Enviar otro mensaje</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Datos de contacto ============ -->
+  <section class="section tint">
+    <div class="container">
+      <div class="pieza-wide" style="margin-bottom:34px"><button class="pieza" type="button" data-ampliar="../img/disenos/apunta-a-lo-grande.jpg" aria-label="Ampliar: Apunta siempre a lo grande: contáctanos para más información"><img src="../img/disenos/apunta-a-lo-grande.jpg" alt="Apunta siempre a lo grande: contáctanos para más información" loading="lazy"></button></div>
+      <div class="mapa" id="mapa"><iframe id="mapa-frame" title="Mapa de ubicación de IDIFTEC No. 12" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+      <p style="text-align:center;margin-top:18px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn btn-dark" id="mapa-link" href="#" target="_blank" rel="noopener">Abrir en Google Maps <i data-i="external"></i></a> <a class="btn btn-primary" href="https://www.facebook.com/idiftec12?mibextid=ZbWKwL" target="_blank" rel="noopener"><i data-i="facebook"></i> Encuéntranos en Facebook</a></p>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="../js/layout.js"></script>
+<script src="../js/contacto.js"></script>
+<script src="../js/piezas.js"></script>
+</body>
+</html>
